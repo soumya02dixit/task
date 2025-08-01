@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="200" cy="150" r="140" fill="#4F46E5" fill-opacity="0.1"/>
+  
+  <!-- Laptop illustration -->
+  <rect x="120" y="100" width="160" height="120" rx="8" fill="#E5E7EB"/>
+  <rect x="130" y="110" width="140" height="90" rx="4" fill="#F9FAFB"/>
+  <rect x="135" y="115" width="130" height="60" rx="2" fill="#DBEAFE"/>
+  <rect x="150" y="185" width="100" height="6" rx="3" fill="#E5E7EB"/>
+  <rect x="175" y="195" width="50" height="10" rx="5" fill="#E5E7EB"/>
+  
+  <!-- Code lines -->
+  <rect x="140" y="130" width="60" height="2" rx="1" fill="#3B82F6"/>
+  <rect x="140" y="140" width="80" height="2" rx="1" fill="#10B981"/>
+  <rect x="140" y="150" width="70" height="2" rx="1" fill="#F59E0B"/>
+  <rect x="140" y="160" width="90" height="2" rx="1" fill="#8B5CF6"/>
+  
+  <!-- User icon -->
+  <circle cx="300" cy="120" r="25" fill="#FFFFFF" fill-opacity="0.9" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="300" cy="110" r="8" fill="#4F46E5"/>
+  <path d="M315 140C315 146.075 308.075 153 300 153C291.925 153 285 146.075 285 140C285 136.5 300 136.5 300 140C300 136.5 315 136.5 315 140Z" fill="#4F46E5"/>
+  
+  <!-- Shield icon -->
+  <path d="M320 70C320 67.7909 318.209 66 316 66H284C281.791 66 280 67.7909 280 70V90C280 110.987 295.58 128 300 128C304.42 128 320 110.987 320 90V70Z" fill="#FFFFFF" fill-opacity="0.9"/>
+  <path d="M320 70C320 67.7909 318.209 66 316 66H284C281.791 66 280 67.7909 280 70V90C280 110.987 295.58 128 300 128C304.42 128 320 110.987 320 90V70Z" stroke="#4F46E5" stroke-width="2"/>
+  <path d="M300 100V120" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M300 80V84" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="80" cy="80" r="6" fill="#10B981" fill-opacity="0.7"/>
+  <circle cx="340" cy="200" r="8" fill="#F59E0B" fill-opacity="0.7"/>
+  <circle cx="100" cy="220" r="5" fill="#8B5CF6" fill-opacity="0.7"/>
+  <circle cx="350" cy="100" r="4" fill="#3B82F6" fill-opacity="0.7"/>
+</svg>
